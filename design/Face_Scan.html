@@ -1,0 +1,194 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vesper — Face Scan</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="32cbd0ce9f42bb85===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#CABEFF',
+        'on-primary': '#31009A',
+        'primary-container': '#947DFF',
+        'on-primary-container': '#20006E',
+        'secondary': '#ECC164',
+        'on-secondary': '#402D00',
+        'secondary-container': '#795900',
+        'on-secondary-container': '#FFD375',
+        'tertiary': '#FFB953',
+        'on-tertiary': '#452B00',
+        'tertiary-container': '#C48311',
+        'on-tertiary-container': '#2F1C00',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'error-container': '#93000A',
+        'on-error-container': '#FFDAD6',
+        'background': '#14121A',
+        'on-background': '#E6E0EC',
+        'surface': '#14121A',
+        'surface-dim': '#14121A',
+        'surface-bright': '#3A3841',
+        'surface-container-lowest': '#0F0D15',
+        'surface-container-low': '#1C1A23',
+        'surface-container': '#201E27',
+        'surface-container-high': '#2B2931',
+        'surface-container-highest': '#36333C',
+        'on-surface': '#E6E0EC',
+        'surface-variant': '#484554',
+        'on-surface-variant': '#C9C4D6',
+        'outline': '#938E9F',
+        'outline-variant': '#484554',
+        'inverse-surface': '#E6E0EC',
+        'inverse-on-surface': '#312F38',
+        'inverse-primary': '#6046CC',
+        'shadow': '#000000',
+        'scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Raleway:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface antialiased">
+  <div class="relative min-h-screen flex flex-col justify-between bg-surface-container-lowest text-on-surface max-w-md mx-auto overflow-hidden">
+
+    <!-- Full-screen Camera Viewfinder -->
+    <img src="https://lh3.googleusercontent.com/aida/ALJJyrDUM8uUTJUsk-zOB0w_U5COtdIJj3rNW2JXTkytvxmEY4Qms4N7Dz_y04VEH2Ac7tCuCQoVbmFcdaRniGHL6L1vf2BTzcxo2x_Ey0C8_c0cfPvsfcB5XRyKbOKztAH9cM-Ycy3lTaxCt1fZqBQrZzON1adc68TVLr6w8En6wUnmbC8h6iG1x2wtu_KZBHP1F9h4I1YJiuK-HMiMUoxz85e9xD0bskKrk7Nz4Pnzq5_urPR2u1XJt-TB74hoeA" alt="Camera viewfinder preview" class="absolute inset-0 w-full h-full object-cover" data-stitch-original-src="821b783915e1931d===../../images/face_scan_portrait.jpg">
+
+    <!-- Top & Bottom Readability Scrims -->
+    <div class="absolute inset-x-0 top-0 h-40 bg-gradient-to-b from-scrim/80 via-scrim/40 to-transparent pointer-events-none"></div>
+    <div class="absolute inset-x-0 bottom-0 h-56 bg-gradient-to-t from-scrim/90 via-scrim/60 to-transparent pointer-events-none"></div>
+
+    <!-- Top Camera Bar -->
+    <header class="relative z-10 flex items-center justify-between px-page-margin pt-gutter-lg">
+      <!-- COMPONENT: button-icon -->
+      <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Close camera" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface-container-high border border-outline-variant/60 text-on-surface transition-colors duration-state-change ease-state-change hover:bg-surface-bright focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary active:scale-95">
+        <span class="material-symbols-outlined text-on-surface" aria-hidden="true">close</span>
+      </button>
+
+      <div class="inline-flex items-center gap-gutter-xs px-3 py-1.5 rounded-full bg-surface-container-high/80 backdrop-blur-md border border-outline-variant/50">
+        <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Face aligned" class="inline-block w-2 h-2 rounded-full bg-secondary"></span>
+        <span class="font-mono text-mono-sm text-on-surface" data-design-text-token="mono-sm">LIGHTING GOOD</span>
+      </div>
+
+      <!-- COMPONENT: button-icon -->
+      <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Flip camera" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface-container-high border border-outline-variant/60 text-on-surface transition-colors duration-state-change ease-state-change hover:bg-surface-bright focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary active:scale-95">
+        <span class="material-symbols-outlined text-on-surface" aria-hidden="true">flip_camera_ios</span>
+      </button>
+    </header>
+
+    <!-- Subtle Minimal Facial Alignment Guide -->
+    <main class="relative z-10 flex-1 flex items-center justify-center px-page-margin">
+      <div class="relative w-64 h-80 flex items-center justify-center" aria-hidden="true">
+        <svg viewBox="0 0 240 310" fill="none" class="w-full h-full">
+          <!-- Subtle oval contour -->
+          <ellipse cx="120" cy="155" rx="94" ry="128" stroke="#ECC164" stroke-opacity="0.75" stroke-width="1.5" stroke-dasharray="6 6"></ellipse>
+          <!-- Corner alignment ticks -->
+          <path d="M26 70 V42 H54" stroke="#CABEFF" stroke-width="2" stroke-linecap="round"></path>
+          <path d="M214 70 V42 H186" stroke="#CABEFF" stroke-width="2" stroke-linecap="round"></path>
+          <path d="M26 240 V268 H54" stroke="#CABEFF" stroke-width="2" stroke-linecap="round"></path>
+          <path d="M214 240 V268 H186" stroke="#CABEFF" stroke-width="2" stroke-linecap="round"></path>
+          <!-- Light facial landmark points -->
+          <circle cx="88" cy="128" r="2.5" fill="#ECC164" fill-opacity="0.9"></circle>
+          <circle cx="152" cy="128" r="2.5" fill="#ECC164" fill-opacity="0.9"></circle>
+          <circle cx="120" cy="158" r="2.5" fill="#CABEFF" fill-opacity="0.9"></circle>
+          <circle cx="96" cy="198" r="2" fill="#ECC164" fill-opacity="0.8"></circle>
+          <circle cx="144" cy="198" r="2" fill="#ECC164" fill-opacity="0.8"></circle>
+          <circle cx="120" cy="236" r="2" fill="#CABEFF" fill-opacity="0.8"></circle>
+        </svg>
+      </div>
+    </main>
+
+    <!-- Bottom Framing Tip & Shutter Controls -->
+    <footer class="relative z-10 flex flex-col items-center gap-gutter-lg px-page-margin pb-gutter-xl">
+      <div class="px-gutter-md py-gutter-sm rounded-full bg-surface-container-high/85 backdrop-blur-md border border-outline-variant/50">
+        <p class="font-body text-body-md text-on-surface text-center" data-design-text-token="body-md">
+          Keep your face centered in good lighting
+        </p>
+      </div>
+
+      <div class="w-full flex items-center justify-between px-gutter-md">
+        <!-- Upload fallback icon -->
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Choose photo from library" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface-container-high border border-outline-variant/60 text-on-surface transition-colors duration-state-change ease-state-change hover:bg-surface-bright focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary active:scale-95">
+          <span class="material-symbols-outlined text-on-surface" aria-hidden="true">photo_library</span>
+        </button>
+
+        <!-- Primary Shutter Button -->
+        <button type="button" aria-label="Capture face scan" class="w-20 h-20 rounded-full p-1.5 border-2 border-primary bg-surface-container/40 backdrop-blur-sm flex items-center justify-center transition-transform duration-state-change ease-state-change hover:scale-105 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary active:scale-95">
+          <span class="w-full h-full rounded-full bg-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-on-primary" aria-hidden="true">auto_awesome</span>
+          </span>
+        </button>
+
+        <!-- Flip Camera Toggle -->
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Switch camera lens" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface-container-high border border-outline-variant/60 text-on-surface transition-colors duration-state-change ease-state-change hover:bg-surface-bright focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary active:scale-95">
+          <span class="material-symbols-outlined text-on-surface" aria-hidden="true">cameraswitch</span>
+        </button>
+      </div>
+    </footer>
+
+  </div>
+
+
+</body></html>

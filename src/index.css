@@ -1,0 +1,173 @@
+@import "tailwindcss";
+
+@theme {
+  /* Color Palette — Stitch Vesper Midnight Celestial System */
+  --color-primary: #CABEFF;
+  --color-on-primary: #31009A;
+  --color-primary-container: #947DFF;
+  --color-on-primary-container: #20006E;
+
+  --color-secondary: #ECC164;
+  --color-on-secondary: #402D00;
+  --color-secondary-container: #795900;
+  --color-on-secondary-container: #FFD375;
+
+  --color-tertiary: #FFB953;
+  --color-on-tertiary: #452B00;
+  --color-tertiary-container: #C48311;
+  --color-on-tertiary-container: #2F1C00;
+
+  --color-error: #FFB4AB;
+  --color-on-error: #690005;
+  --color-error-container: #93000A;
+  --color-on-error-container: #FFDAD6;
+
+  --color-background: #14121A;
+  --color-on-background: #E6E0EC;
+  --color-surface: #14121A;
+  --color-surface-dim: #14121A;
+  --color-surface-bright: #3A3841;
+  --color-surface-container-lowest: #0F0D15;
+  --color-surface-container-low: #1C1A23;
+  --color-surface-container: #201E27;
+  --color-surface-container-high: #2B2931;
+  --color-surface-container-highest: #36333C;
+  --color-on-surface: #E6E0EC;
+  --color-surface-variant: #484554;
+  --color-on-surface-variant: #C9C4D6;
+  --color-outline: #938E9F;
+  --color-outline-variant: #484554;
+  --color-inverse-surface: #E6E0EC;
+  --color-inverse-on-surface: #312F38;
+  --color-inverse-primary: #6046CC;
+  --color-shadow: #000000;
+  --color-scrim: #000000;
+
+  /* Border Radius */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  /* Spacing */
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 40px;
+  --spacing-page-margin: 20px;
+
+  /* Typography */
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-headline: "Playfair Display", Georgia, serif;
+  --font-title: "Raleway", system-ui, sans-serif;
+  --font-body: "Raleway", system-ui, sans-serif;
+  --font-label: "Raleway", system-ui, sans-serif;
+  --font-mono: "Spline Sans Mono", ui-monospace, monospace;
+
+  /* Transitions */
+  --transition-duration-state-change: 120ms;
+  --transition-duration-surface-enter: 280ms;
+  --transition-duration-surface-exit: 180ms;
+  --ease-state-change: ease-out;
+  --ease-surface-enter: cubic-bezier(0.2, 0, 0, 1);
+  --ease-surface-exit: cubic-bezier(0.3, 0, 1, 1);
+}
+
+@layer utilities {
+  .text-display-lg {
+    font-size: 40px;
+    line-height: 46px;
+    letter-spacing: -0.5px;
+    font-weight: 600;
+  }
+  .text-display-lg-mobile {
+    font-size: 30px;
+    line-height: 36px;
+    letter-spacing: -0.25px;
+    font-weight: 600;
+  }
+  .text-headline-lg {
+    font-size: 34px;
+    line-height: 40px;
+    letter-spacing: -0.25px;
+    font-weight: 600;
+  }
+  .text-headline-lg-mobile {
+    font-size: 24px;
+    line-height: 30px;
+    letter-spacing: 0px;
+    font-weight: 600;
+  }
+  .text-headline-md {
+    font-size: 20px;
+    line-height: 26px;
+    letter-spacing: 0px;
+    font-weight: 600;
+  }
+  .text-title-lg {
+    font-size: 18px;
+    line-height: 24px;
+    letter-spacing: 0px;
+    font-weight: 600;
+  }
+  .text-title-md {
+    font-size: 16px;
+    line-height: 22px;
+    letter-spacing: 0.1px;
+    font-weight: 600;
+  }
+  .text-body-lg {
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0.15px;
+    font-weight: 400;
+  }
+  .text-body-md {
+    font-size: 14px;
+    line-height: 21px;
+    letter-spacing: 0.15px;
+    font-weight: 400;
+  }
+  .text-label-lg {
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 0.2px;
+    font-weight: 600;
+  }
+  .text-label-sm {
+    font-size: 12px;
+    line-height: 16px;
+    letter-spacing: 0.3px;
+    font-weight: 600;
+  }
+  .text-mono-sm {
+    font-size: 12px;
+    line-height: 16px;
+    letter-spacing: 0.4px;
+    font-weight: 500;
+  }
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

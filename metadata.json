@@ -1,0 +1,6 @@
+{
+  "name": "Vesper",
+  "description": "Physiognomy & Aura Face Reading — Discover your daily energy, career momentum, and personal outlook through facial harmony.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

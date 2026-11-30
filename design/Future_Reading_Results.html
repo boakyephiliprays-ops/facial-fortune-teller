@@ -1,0 +1,269 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vesper — Future Reading Results</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="32cbd0ce9f42bb85===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#CABEFF',
+        'on-primary': '#31009A',
+        'primary-container': '#947DFF',
+        'on-primary-container': '#20006E',
+        'secondary': '#ECC164',
+        'on-secondary': '#402D00',
+        'secondary-container': '#795900',
+        'on-secondary-container': '#FFD375',
+        'tertiary': '#FFB953',
+        'on-tertiary': '#452B00',
+        'tertiary-container': '#C48311',
+        'on-tertiary-container': '#2F1C00',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'error-container': '#93000A',
+        'on-error-container': '#FFDAD6',
+        'background': '#14121A',
+        'on-background': '#E6E0EC',
+        'surface': '#14121A',
+        'surface-dim': '#14121A',
+        'surface-bright': '#3A3841',
+        'surface-container-lowest': '#0F0D15',
+        'surface-container-low': '#1C1A23',
+        'surface-container': '#201E27',
+        'surface-container-high': '#2B2931',
+        'surface-container-highest': '#36333C',
+        'on-surface': '#E6E0EC',
+        'surface-variant': '#484554',
+        'on-surface-variant': '#C9C4D6',
+        'outline': '#938E9F',
+        'outline-variant': '#484554',
+        'inverse-surface': '#E6E0EC',
+        'inverse-on-surface': '#312F38',
+        'inverse-primary': '#6046CC',
+        'shadow': '#000000',
+        'scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Raleway:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface antialiased">
+  <div class="min-h-screen flex flex-col bg-surface text-on-surface max-w-md mx-auto">
+
+    <!-- Contextual Header -->
+    <header class="flex items-center justify-between px-page-margin pt-gutter-lg pb-gutter-sm">
+      <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Back to Home" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface-container-high border border-outline-variant/60 text-on-surface transition-colors duration-state-change ease-state-change hover:bg-surface-bright focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary active:scale-95">
+        <span class="material-symbols-outlined text-on-surface" aria-hidden="true">arrow_back</span>
+      </button>
+
+      <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Your Reading</span>
+
+      <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Share reading" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface-container-high border border-outline-variant/60 text-on-surface transition-colors duration-state-change ease-state-change hover:bg-surface-bright focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary active:scale-95">
+        <span class="material-symbols-outlined text-on-surface" aria-hidden="true">ios_share</span>
+      </button>
+    </header>
+
+    <!-- Scrollable Results Content -->
+    <main class="flex-1 flex flex-col gap-gutter-xl px-page-margin py-gutter-md">
+
+      <!-- Summary Aura Card -->
+      <section aria-label="Aura Summary">
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col gap-gutter-md p-gutter-lg rounded-xl bg-surface-container-high border border-outline-variant/60">
+          <header class="flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDUM8uUTJUsk-zOB0w_U5COtdIJj3rNW2JXTkytvxmEY4Qms4N7Dz_y04VEH2Ac7tCuCQoVbmFcdaRniGHL6L1vf2BTzcxo2x_Ey0C8_c0cfPvsfcB5XRyKbOKztAH9cM-Ycy3lTaxCt1fZqBQrZzON1adc68TVLr6w8En6wUnmbC8h6iG1x2wtu_KZBHP1F9h4I1YJiuK-HMiMUoxz85e9xD0bskKrk7Nz4Pnzq5_urPR2u1XJt-TB74hoeA" alt="Your scanned portrait" class="w-12 h-12 rounded-full object-cover border border-secondary/60 shrink-0" data-stitch-original-src="821b783915e1931d===../../images/face_scan_portrait.jpg">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-mono text-mono-sm text-secondary" data-design-text-token="mono-sm">AURA SIGNATURE • NOV 29</span>
+                <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="self-start inline-flex items-center gap-gutter-xs px-2.5 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label text-label-sm">
+                  <span data-design-text-token="label-sm">Solar Clarity</span>
+                </span>
+              </div>
+            </div>
+          </header>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <h1 class="font-headline text-headline-lg-mobile text-on-surface text-balance" data-design-text-token="headline-lg-mobile">
+              Quiet Clarity &amp; Rising Momentum
+            </h1>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Your features reflect grounded composure paired with renewed curiosity. The next six weeks favor decisive creative steps and open conversations.
+            </p>
+          </div>
+        </article>
+      </section>
+
+      <!-- Categorized Prediction Cards -->
+      <section aria-label="Future Predictions" class="flex flex-col gap-gutter-md">
+        <h2 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Your Outlook</h2>
+
+        <div class="grid grid-cols-1 gap-gutter-md">
+          <!-- Career & Wealth -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col gap-gutter-sm p-gutter-lg rounded-lg bg-surface-container border border-outline-variant/40">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-secondary" aria-hidden="true">trending_up</span>
+                <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Career &amp; Wealth</h3>
+              </div>
+              <span class="font-mono text-mono-sm text-secondary tabular-nums" data-design-text-token="mono-sm">92%</span>
+            </header>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+              An unexpected collaboration arrives mid-month. Trust your preparation when negotiating scope or compensation.
+            </p>
+          </article>
+
+          <!-- Love & Relationships -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col gap-gutter-sm p-gutter-lg rounded-lg bg-surface-container border border-outline-variant/40">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-primary" aria-hidden="true">favorite</span>
+                <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Love &amp; Relationships</h3>
+              </div>
+              <span class="font-mono text-mono-sm text-primary tabular-nums" data-design-text-token="mono-sm">86%</span>
+            </header>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Warmth around your eye line invites honest connection. A candid conversation deepens trust with someone close.
+            </p>
+          </article>
+
+          <!-- Health & Energy -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col gap-gutter-sm p-gutter-lg rounded-lg bg-surface-container border border-outline-variant/40">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-secondary" aria-hidden="true">spa</span>
+                <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Health &amp; Energy</h3>
+              </div>
+              <span class="font-mono text-mono-sm text-secondary tabular-nums" data-design-text-token="mono-sm">89%</span>
+            </header>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Energy peaks in the morning hours. Protect quiet evening routines to keep mental clarity sharp.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Key Facial Traits Breakdown -->
+      <section aria-label="Key Facial Traits" class="flex flex-col gap-gutter-md">
+        <h2 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Key Facial Traits</h2>
+
+        <div class="flex flex-col gap-gutter-sm p-gutter-lg rounded-lg bg-surface-container-low border border-outline-variant/40">
+          <div class="flex items-start gap-gutter-md pb-gutter-sm border-b border-outline-variant/30">
+            <span class="material-symbols-outlined text-secondary mt-0.5 shrink-0" aria-hidden="true">visibility</span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Eyes</h3>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Evenly spaced, bright gaze points to observant judgment and strong intuition in new environments.
+              </p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-gutter-md py-gutter-sm border-b border-outline-variant/30">
+            <span class="material-symbols-outlined text-primary mt-0.5 shrink-0" aria-hidden="true">horizontal_rule</span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Brow</h3>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Gentle arch signals creative adaptability and patience when plans shift unexpectedly.
+              </p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-gutter-md pt-gutter-sm">
+            <span class="material-symbols-outlined text-secondary mt-0.5 shrink-0" aria-hidden="true">sentiment_satisfied</span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Jawline</h3>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Defined, balanced contour reflects steady follow-through on long-term commitments.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Bottom Action Bar -->
+    <footer class="px-page-margin py-gutter-lg border-t border-outline-variant/30 bg-surface flex flex-col gap-gutter-sm">
+      <div class="grid grid-cols-2 gap-gutter-sm">
+        <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-3 rounded-full bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-surface-bright focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary active:scale-95">
+          <span class="material-symbols-outlined" aria-hidden="true">bookmark</span>
+          <span data-design-text-token="label-lg">Save Reading</span>
+        </button>
+
+        <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-3 rounded-full bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-surface-bright focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary active:scale-95">
+          <span class="material-symbols-outlined" aria-hidden="true">share</span>
+          <span data-design-text-token="label-lg">Share</span>
+        </button>
+      </div>
+
+      <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-full bg-primary text-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-primary-container hover:text-on-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary active:scale-95">
+        <span class="material-symbols-outlined" aria-hidden="true">refresh</span>
+        <span data-design-text-token="label-lg">Scan Again</span>
+      </button>
+    </footer>
+
+  </div>
+
+
+</body></html>

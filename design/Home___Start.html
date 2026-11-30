@@ -1,0 +1,206 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vesper — Home</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="32cbd0ce9f42bb85===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#CABEFF',
+        'on-primary': '#31009A',
+        'primary-container': '#947DFF',
+        'on-primary-container': '#20006E',
+        'secondary': '#ECC164',
+        'on-secondary': '#402D00',
+        'secondary-container': '#795900',
+        'on-secondary-container': '#FFD375',
+        'tertiary': '#FFB953',
+        'on-tertiary': '#452B00',
+        'tertiary-container': '#C48311',
+        'on-tertiary-container': '#2F1C00',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'error-container': '#93000A',
+        'on-error-container': '#FFDAD6',
+        'background': '#14121A',
+        'on-background': '#E6E0EC',
+        'surface': '#14121A',
+        'surface-dim': '#14121A',
+        'surface-bright': '#3A3841',
+        'surface-container-lowest': '#0F0D15',
+        'surface-container-low': '#1C1A23',
+        'surface-container': '#201E27',
+        'surface-container-high': '#2B2931',
+        'surface-container-highest': '#36333C',
+        'on-surface': '#E6E0EC',
+        'surface-variant': '#484554',
+        'on-surface-variant': '#C9C4D6',
+        'outline': '#938E9F',
+        'outline-variant': '#484554',
+        'inverse-surface': '#E6E0EC',
+        'inverse-on-surface': '#312F38',
+        'inverse-primary': '#6046CC',
+        'shadow': '#000000',
+        'scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Raleway:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface antialiased">
+  <div class="min-h-screen flex flex-col justify-between bg-surface text-on-surface max-w-md mx-auto">
+
+    <!-- Top Header -->
+    <header class="flex items-center justify-between px-page-margin pt-gutter-lg pb-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <span class="material-symbols-outlined text-secondary" aria-hidden="true">auto_awesome</span>
+        <span class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Vesper</span>
+      </div>
+      <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label text-label-sm">
+        <span data-design-text-token="label-sm">Nov 29</span>
+      </span>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 flex flex-col gap-gutter-xl px-page-margin py-gutter-md">
+
+      <!-- Welcoming Hero Area -->
+      <section aria-label="Face Reading Start" class="flex flex-col gap-gutter-lg">
+        <div class="relative overflow-hidden rounded-xl border border-outline-variant/50 bg-surface-container">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrD9u4LaP24wJF_SMwwYATD6OEgAgJkR9JDZl8h6GuHfFFvSScH-whZOH7zHfLwLYyO1L2f96X-iJ5MVypchXDbUfQgquMa1ri-cflVkccB41lahkZqfHJ8vanujK96y_Pw6bTnMBbJROhH0GesUaHYMa6RH-6gpK0xMldbROrpM69vzKEuHImrRswPJCx1PiAaRlJHaxKndgs6YKG-8HNpjSsRQ4bHKfymcBIW5PBDHbkgbRdrHiBA383YMMw" alt="Celestial moon phases and constellation lines" class="w-full h-48 object-cover" data-stitch-original-src="8d6451b750c09d85===../../images/home_celestial_hero.jpg">
+          <div class="absolute inset-0 bg-gradient-to-t from-surface-container via-surface-container/60 to-transparent"></div>
+          <div class="relative -mt-12 px-gutter-lg pb-gutter-lg flex flex-col gap-gutter-sm">
+            <span class="font-mono text-mono-sm text-secondary" data-design-text-token="mono-sm">PHYSIOGNOMY &amp; AURA</span>
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-on-surface text-balance">Read the story written in your features</h1>
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">A quiet three-second scan reveals your daily energy, career momentum, and personal outlook.</p>
+          </div>
+        </div>
+
+        <!-- Primary & Secondary Actions -->
+        <div class="flex flex-col gap-gutter-sm">
+          <!-- COMPONENT: button-with-icon -->
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-full bg-primary text-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-primary-container hover:text-on-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary active:scale-95">
+            <span class="material-symbols-outlined" aria-hidden="true">face</span>
+            <span data-design-text-token="label-lg">Scan My Face</span>
+          </button>
+
+          <!-- COMPONENT: button-secondary -->
+          <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-full bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-surface-bright focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary active:scale-95">
+            <span class="material-symbols-outlined text-on-surface-variant" aria-hidden="true">photo_library</span>
+            <span data-design-text-token="label-lg">Upload a Photo</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Recent & Daily Readings Preview -->
+      <section aria-label="Recent Readings" class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Recent &amp; Daily Readings</h2>
+          <span class="font-mono text-mono-sm text-outline tabular-nums" data-design-text-token="mono-sm">2 SAVED</span>
+        </div>
+
+        <div class="grid grid-cols-1 gap-gutter-sm">
+          <!-- COMPONENT: card-interactive -->
+          <a href="#daily-reading" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="flex items-center justify-between gap-gutter-md p-gutter-md rounded-lg bg-surface-container-low border border-outline-variant/40 transition-colors duration-state-change ease-state-change hover:bg-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
+            <div class="flex items-center gap-gutter-md">
+              <div class="w-10 h-10 rounded-full bg-secondary-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-on-secondary-container" aria-hidden="true">wb_twilight</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Today’s Aura Forecast</h3>
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Quiet clarity &amp; steady focus</p>
+              </div>
+            </div>
+            <span class="material-symbols-outlined text-on-surface-variant shrink-0" aria-hidden="true">chevron_right</span>
+          </a>
+
+          <!-- COMPONENT: card-interactive -->
+          <a href="#past-reading" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="flex items-center justify-between gap-gutter-md p-gutter-md rounded-lg bg-surface-container-low border border-outline-variant/40 transition-colors duration-state-change ease-state-change hover:bg-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
+            <div class="flex items-center gap-gutter-md">
+              <div class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-primary" aria-hidden="true">history</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Full Feature Reading</h3>
+                <p class="font-body text-body-md text-on-surface-variant tabular-nums" data-design-text-token="body-md">Nov 24 • 92% Career Alignment</p>
+              </div>
+            </div>
+            <span class="material-symbols-outlined text-on-surface-variant shrink-0" aria-hidden="true">chevron_right</span>
+          </a>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Subtle Privacy Note Footer -->
+    <footer class="px-page-margin py-gutter-lg text-center">
+      <p class="font-body text-body-md text-outline" data-design-text-token="body-md">Photos are analyzed privately and never stored without your permission.</p>
+    </footer>
+
+  </div>
+
+
+</body></html>
